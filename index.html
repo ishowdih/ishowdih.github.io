@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ishowdih</title>
+  <meta name="description" content="ishowdih on GitHub — projects, code, and Fischob.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="https://github.com/ishowdih.png?size=64">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="page header-inner">
+      <a class="brand" href="#top">
+        <img src="https://github.com/ishowdih.png?size=48" alt="" width="24" height="24">
+        <span class="brand-name">ishowdih</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#fischob">Fischob</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="https://github.com/ishowdih" target="_blank" rel="noopener">GitHub</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="page hero-inner">
+        <img class="hero-avatar" src="https://github.com/ishowdih.png?size=200" alt="ishowdih's avatar"
+             id="hero-avatar" width="96" height="96">
+        <h1>ishowdih</h1>
+        <p class="lede" id="bio">Python developer. Building things for the terminal.</p>
+        <p class="hero-meta mono" id="profile-meta">loading profile&hellip;</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="https://github.com/ishowdih?tab=repositories" target="_blank" rel="noopener">All repositories</a>
+          <a class="btn btn-secondary btn-lg" href="#projects">Browse projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="page">
+        <div class="section-head">
+          <p class="eyebrow mono">// projects</p>
+          <h2>Repositories</h2>
+          <p class="section-sub">Pulled live from the GitHub API — always up to date.</p>
+        </div>
+        <div class="toolbar">
+          <input type="search" id="repo-search" class="search mono" placeholder="search repos..." autocomplete="off">
+          <select id="lang-filter" class="search mono" aria-label="Filter by language">
+            <option value="">all languages</option>
+          </select>
+          <select id="repo-sort" class="search mono" aria-label="Sort repositories">
+            <option value="updated">recently updated</option>
+            <option value="stars">most stars</option>
+            <option value="name">name a&ndash;z</option>
+          </select>
+        </div>
+        <div class="grid grid-3" id="repo-grid">
+          <div class="skeleton card"></div>
+          <div class="skeleton card"></div>
+          <div class="skeleton card"></div>
+        </div>
+        <p class="empty mono" id="repo-empty" hidden>no repositories match.</p>
+        <div class="error-box" id="repo-error" hidden>
+          <p>couldn't reach the GitHub API (rate limit or offline).</p>
+          <p class="mono">browse everything directly:
+            <a href="https://github.com/ishowdih?tab=repositories" target="_blank" rel="noopener">github.com/ishowdih</a></p>
+          <button class="btn btn-secondary btn-sm" id="retry-btn" type="button">retry</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="fischob">
+      <div class="page">
+        <div class="section-head">
+          <p class="eyebrow mono">// current project</p>
+          <h2>Fischob</h2>
+        </div>
+        <div class="card fischob-card">
+          <div class="fischob-copy">
+            <span class="chip mono">in development</span>
+            <h3>You are the fish.</h3>
+            <p>A 2D ocean-survival game for the terminal, written in Python. Eat smaller fish, grow, hide in kelp, and stay off the sharks' menu. Multiplayer with a listen-server architecture &mdash; friends join with a code or IP:port.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://github.com/ishowdih/fischob" target="_blank" rel="noopener">View on GitHub</a>
+            </div>
+          </div>
+          <pre class="fischob-term mono" aria-hidden="true"><code><span class="t-dim">$</span> python fischob.py
+<span class="t-dim">╭────────── the deep ──────────╮</span>
+<span class="t-dim">│</span>  ~ ~ ~ <span class="t-orange">&gt;==##&gt;</span> ~ ~ ~ ~ ~ ~ <span class="t-dim">│</span>
+<span class="t-dim">│</span>  ~ <span class="t-orange">&gt;&lt;&gt;</span> ~ ~ ~ ~ W ~ ~ ~ ~ ~ ~ <span class="t-dim">│</span>
+<span class="t-dim">╰──────────────────────────────╯</span>
+<span class="t-orange">&gt;</span> a shark noticed you.</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="page">
+        <div class="section-head">
+          <p class="eyebrow mono">// about</p>
+          <h2>About me</h2>
+        </div>
+        <div class="card about-card">
+          <p id="about-bio">Python developer. I like building small, sharp tools and games that live in the terminal.</p>
+          <p class="mono about-meta" id="about-meta"></p>
+          <div class="hero-actions">
+            <a class="btn btn-secondary" href="https://github.com/ishowdih" target="_blank" rel="noopener">github.com/ishowdih</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="page footer-inner">
+      <p class="footer-note mono">© 2025 ishowdih &middot; plain html/css/js &middot; repos served by the github rest api</p>
+      <p class="footer-fine mono">no frameworks were harmed &middot; best viewed in the dark</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
